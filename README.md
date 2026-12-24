@@ -1,1 +1,1 @@
-# My second project 
+# Currency Convertor app
