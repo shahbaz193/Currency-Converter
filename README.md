@@ -1,1 +1,1 @@
-# Currency Convertor app
+# Currency Converter app
